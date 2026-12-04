@@ -1,0 +1,25 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+earthengine-api==1.7.34
+numpy==2.2.0
+scipy==1.15.0
+Pillow==11.1.0
+rasterio==1.4.3
+geopandas==1.0.1
+shapely==2.0.6
+pydantic==2.10.3
+pydantic-settings==2.7.0
+python-dotenv==1.0.1
+python-multipart==0.0.18
+aiofiles==24.1.0
+httpx==0.28.1
+reportlab==4.2.5
+geemap==0.38.0
+matplotlib==3.10.0
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
+torch>=2.1.0
+torchvision>=0.16.0
+transformers==4.47.0
+huggingface-hub==0.27.0
+pytest==8.3.4
+pytest-asyncio==0.24.0

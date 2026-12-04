@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.venv/
+
+# Node
+node_modules/
+frontend/dist/
+.cache/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# GEE credentials
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!frontend/**/*.json
+!backend/app/tests/fixtures/*.json
+
+# Model weights
+ml/weights/
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.onnx
+
+# Exports & outputs
+exports/
+outputs/
+*.tif
+*.tiff
+*.geojson
+!backend/app/tests/fixtures/*.geojson
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Misc
+*.log
+.pytest_cache/
+htmlcov/
+.coverage
